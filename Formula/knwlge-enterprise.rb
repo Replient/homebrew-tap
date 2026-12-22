@@ -1,34 +1,34 @@
 # Homebrew formula template for the Knwlge Enterprise Server.
 #
-# scripts/release/render-formula.mjs substitutes 1.2.8 and the four __SHA256_*__
+# scripts/release/render-formula.mjs substitutes 1.2.9 and the four __SHA256_*__
 # placeholders from a release's checksums.txt; the release workflow commits the result to
 # Formula/knwlge-enterprise.rb on `main` of Replient/homebrew-tap. Do not edit the published
 # formula by hand; change this template and cut a release.
 class KnwlgeEnterprise < Formula
   desc "Source-backed context server for AI coding assistants, run on your own machine"
   homepage "https://knwlge.com"
-  version "1.2.8"
+  version "1.2.9"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.8/knwlge-enterprise-1.2.8-darwin-arm64.tar.gz"
-      sha256 "1d8dd17f7e610bceb7a61ea85aad76475bbd86f208e45fa967ac54284d541e8e"
+      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.9/knwlge-enterprise-1.2.9-darwin-arm64.tar.gz"
+      sha256 "6877c35de428e94ec9c6a9bedb95c0718a4eaab8839c8e203b950e1d1107d91e"
     end
     on_intel do
-      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.8/knwlge-enterprise-1.2.8-darwin-x64.tar.gz"
-      sha256 "69163d96e0b01628b9b5ea79fa3edb610d9aa12bf7f419d0e20cc043cd8b6114"
+      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.9/knwlge-enterprise-1.2.9-darwin-x64.tar.gz"
+      sha256 "61b112459e1ccf7d4e0d4d690a6e0bc14773600645bbdcfc58c9a5e8b22a5252"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.8/knwlge-enterprise-1.2.8-linux-arm64.tar.gz"
-      sha256 "5b048110285525b620aed40dc7d0fc98c8ddeb3aec096543adfc1511e66a77aa"
+      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.9/knwlge-enterprise-1.2.9-linux-arm64.tar.gz"
+      sha256 "3c6f1d9d1229620d04b3e1bd277be28c11e97a10c158e0b8a9c82caa4ed5f0fa"
     end
     on_intel do
-      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.8/knwlge-enterprise-1.2.8-linux-x64.tar.gz"
-      sha256 "48b311d26bfc76b2ff8bc0304b32f5c0bc15bd1723d2c78eb27cf7af8f5b1710"
+      url "https://github.com/Replient/knwlge-releases/releases/download/enterprise-v1.2.9/knwlge-enterprise-1.2.9-linux-x64.tar.gz"
+      sha256 "9d9140244325ef86a0c5e7d3e88fbc169b2655fc0ea67a4fe60f0eb9a75330e4"
     end
   end
 
