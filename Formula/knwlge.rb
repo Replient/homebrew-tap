@@ -1,15 +1,15 @@
 # Homebrew formula template for the `knwlge` developer CLI.
 #
 # The release workflow (.github/workflows/release.yml) substitutes
-# 1.2.10 and 8066a6cb1a881295cdbc72125ad132b6a33450b04502a32d437184a3cce2a414 and commits the result to
+# 1.2.11 and 170cad0774a891f8efa0d518efd0ede6427aa64e8d5a48a947862b6b22beb19a and commits the result to
 # Formula/knwlge.rb on `main` of Replient/homebrew-tap. Do not edit the
 # published formula by hand; change this template and cut a release.
 class Knwlge < Formula
   desc "Knwlge developer CLI: sign in to a Knwlge Enterprise Server and wire AI coding assistants to it"
   homepage "https://github.com/Replient/knwlge-cli"
-  url "https://github.com/Replient/knwlge-releases/releases/download/cli-v1.2.10/knwlge-1.2.10.tgz"
-  sha256 "8066a6cb1a881295cdbc72125ad132b6a33450b04502a32d437184a3cce2a414"
-  version "1.2.10"
+  url "https://github.com/Replient/knwlge-releases/releases/download/cli-v1.2.11/knwlge-1.2.11.tgz"
+  sha256 "170cad0774a891f8efa0d518efd0ede6427aa64e8d5a48a947862b6b22beb19a"
+  version "1.2.11"
   license :cannot_represent
 
   depends_on "node@22"
